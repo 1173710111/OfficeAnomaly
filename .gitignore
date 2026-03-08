@@ -1,0 +1,29 @@
+# UE generated files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.idea/
+
+# Keep repository code-only (exclude heavy assets)
+Content/
+RawAssets/
+Backup/
+
+# Build artifacts / IDE
+Build/*
+!Build/**/*.cs
+!Build/**/*.xml
+!Build/**/*.ini
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.DotSettings.user
+
+# OS files
+.DS_Store
+Thumbs.db

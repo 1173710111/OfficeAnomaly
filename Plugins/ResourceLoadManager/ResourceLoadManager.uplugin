@@ -1,0 +1,24 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "ResourceLoadManager",
+	"Description": "Manages asset loading and preloading using StreamableManager.",
+	"Category": "Other",
+	"CreatedBy": "lan",
+	"CreatedByURL": "",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "ResourceLoadManager",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

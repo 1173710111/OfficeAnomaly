@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "64Fv0qc3CoQ=",
+  "success": true,
+  "projectFilePath": "E:\\GameDev\\Projects\\GameJam2025\\unreal_project\\Plugins\\UnLua\\Source\\UnLuaDefaultParamCollectorUbtPlugin\\UnLuaDefaultParamCollectorUbtPlugin.ubtplugin.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lenovo\\.nuget\\packages\\microsoft.csharp\\4.7.0\\microsoft.csharp.4.7.0.nupkg.sha512"
+  ],
+  "logs": []
+}
